@@ -1,15 +1,13 @@
-# GraphQL endpoint for Junior Developer position in Scandiweb
+# Cart GraphQL server
 
-### Overview
+The GraphQL API behind the Cart storefront, built with Apollo Server and TypeScript. It serves categories, products with their attributes and prices, and the list of currencies.
 
-You are going to need this endpoint in order to implement the assignment given to you (minimalistic storefront).
+## Getting started
 
-### How to start
+```bash
+npm install
+npm run build
+npm start
+```
 
-In order to start this endpoint, follow these steps
-
-1. Install dependencies
-2. Build the project - `yarn build`
-3. Start the project - `yarn start`
-
->**Note**: During the assignment, do not modify this endpoint. Also, no need to provide it along with your assessment.
+The server runs on `http://localhost:4000`.
